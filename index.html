@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/material-design-icons/3.0.1/iconfont/material-icons.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- AOS Stylesheet in <head> -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <!-- slider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.9/slick-theme.min.css"> -->
+     <!-- mobile css -->
+      <link rel="stylesheet" href="css/mobile.css">
+
+
+
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="custom-cursor"></div>
+
+
+    <section class="header bg-dark py-2">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/white1.svg" alt="Logo" style="height: 40px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Matches</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Pages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact Us</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto d-flex flex-row align-items-center gap-3 icon1">
+                        <div class="search-bar">
+                            <span class="search-icon"></span>
+                            <form class="search" action="">
+                                <input class="search" type="text" placeholder="Search" />
+                                <button type="submit" class="btn">
+                                    <i class="fa-solid fa-magnifying-glass">
+                                    </i>
+                                </button>
+                            </form>
+                        </div>
+                        <li>
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="nav-link d-flex align-items-center gap-1" href="#">
+                                <i class="fa-solid fa-gamepad"></i>
+                                <span class="d-none d-md-inline">Get in Touch</span>
+                            </a>
+                        </li>
+                        <!-- Hamburger Icon -->
+                        <div class="header__hamburger" id="hamburger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <!-- Navigation Menu -->
+                        <nav class="header__nav" id="navMenu">
+                            <ul>
+                                <a class="navbar-brand" href="index.html">
+                                    <img src="images/white14.svg" alt="Logo" style="height: 40px;">
+                                </a>
+
+                                <p class="text d-none d-xl-block">
+                                    Nullam dignissim, ante scelerisque the is euismod fermentum odio sem semper the is
+                                    erat, a feugiat leo urna eget eros. Duis Aenean a imperdiet risus.
+                                </p>
+
+
+                                <div class="offcanvas__contact">
+                                    <h4>Contact Info</h4>
+                                    <ul>
+                                        <li class="d-flex align-items-center">
+                                            <div class="offcanvas__contact-icon">
+                                                <i class="fa-solid fa-location-dot"></i>
+                                            </div>
+                                            <div class="offcanvas__contact-text">
+                                                <a target="_blank" href="#">Main Street, Melbourne, Australia</a>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div class="offcanvas__contact-icon mr-15">
+                                                <i class="fa-solid fa-envelope"></i>
+                                            </div>
+                                            <div class="offcanvas__contact-text">
+                                                <a href="mailto:info@example.com"><span
+                                                        class="mailto:info@example.com">info@example.com</span></a>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div class="offcanvas__contact-icon mr-15">
+                                                <i class="fa-solid fa-clock"></i>
+                                            </div>
+                                            <div class="offcanvas__contact-text">
+                                                <a target="_blank" href="#">Mod-friday, 09am -05pm</a>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center">
+                                            <div class="offcanvas__contact-icon mr-15">
+                                                <i class="fa-solid fa-phone"></i>
+                                            </div>
+                                            <div class="offcanvas__contact-text">
+                                                <a href="tel:+11002345909">+11002345909</a>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <div class="social-icon d-flex align-items-center">
+                                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                        <a href="#"><i class="fab fa-youtube"></i></a>
+                                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </ul>
+                        </nav>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5">
+                    <div class="white-img">
+                        <img src="images/white3.png" alt="img">
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="white-content">
+                        <h6 class="wow-content">your future ultimate gaming world . . .</h6>
+                        <h1 class="wow-content">
+                            level up new gaming
+                            experience
+                        </h1>
+                    </div>
+                    <div class="woo-button">
+                        <a href="#" class="gt-theme-btn">purchase game</a>
+                        <a href="#" class="style-border">
+                            view more
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="xport-banner">
+        <div class="game">
+            <img src="images/white4.png">
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-5">
+                    <div class="about-content">
+                        <div class="two-main">
+                            <h6 class="about-xport">About Xports</h6>
+                            <h2 class="journey">the journey of<br>
+                                <span>the xports</span>
+                            </h2>
+                        </div>
+                        <p class="game-studio ">A game studio crafting exciting, high-quality video games, prioritizing
+                            immersive gameplay and mechanics.</p>
+                        <div class="gt-about-box-wrapper top_view_2 item-hover">
+                            <div class="gt-about-box-item">
+                                <div class="gt-about-box bg-color">
+                                    <div class="icon">
+                                        <img src="images/white5.svg" alt="img">
+                                    </div>
+                                    <div class="content">
+                                        <h5>VR Supported</h5>
+                                        <p>
+                                            A game studio crafting exciting, video games
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="gt-about-box border-none">
+                                    <div class="icon">
+                                        <img src="images/white6.svg" alt="img">
+                                    </div>
+                                    <div class="content">
+                                        <h5>Location Tagging</h5>
+                                        <p>
+                                            A game studio crafting exciting, video games
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="gt-about-box-item">
+                                <div class="gt-about-box">
+                                    <div class="icon">
+                                        <img src="images/white7.svg" alt="img">
+                                    </div>
+                                    <div class="content">
+                                        <h5>Multi dimension</h5>
+                                        <p>
+                                            A game studio crafting exciting, video games
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="gt-about-box border-none bg-color">
+                                    <div class="icon">
+                                        <img src="images/white8.svg" alt="img">
+                                    </div>
+                                    <div class="content">
+                                        <h5>Console System</h5>
+                                        <p>
+                                            A game studio crafting exciting, video games
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="row g-4">
+                        <!-- Left Image: Fade in from right -->
+                        <div class="col-xl-7 col-lg-12 col-md-7">
+                            <div class="fix">
+                                <div class="gt-about-image left_view">
+                                    <img src="images/white9.png" alt="img">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Image: Fade in from top -->
+                        <div class="col-xl-5 col-lg-12 col-md-5">
+                            <div class="gt-about-image gt-about-image-2 top_view">
+                                <img src="images/white10.png" alt="img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- section end -->
+    <!-- Scroll Left to Right -->
+    <section class="slider">
+        <div class="scroll-container">
+            <div class="scrolling-text">
+                <div class="marquee-wrap">
+                    <div class="marquee-item">
+                        <span class="text-marquee">
+                            The Ultimate Faceoff
+                        </span>
+                        <img src="images/white12.png" alt="img" class="img-marquee">
+                        <span class="text-marquee">
+                            Warriors of the Arena
+                        </span>
+                    </div>
+                    <div class="marquee-item">
+                        <span class="text-marquee">
+                            The Ultimate Faceoff
+                        </span>
+                        <img src="images/white12.png" alt="img" class="img-marquee">
+                        <span class="text-marquee">
+                            Warriors of the Arena
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Right to Left -->
+    <section class="slider">
+        <div class="scroll-container">
+            <div class="scrolling-text reverse">
+                <div class="marquee-wrap">
+                    <div class="marquee-item">
+                        <span class="text-marquee">
+                            The Ultimate Faceoff
+                        </span>
+                        <img src="images/white12.png" alt="img" class="img-marquee">
+                        <span class="text-marquee">
+                            Warriors of the Arena
+                        </span>
+                    </div>
+                    <div class="marquee-item">
+                        <span class="text-marquee">
+                            The Ultimate Faceoff
+                        </span>
+                        <img src="images/white12.png" alt="img" class="img-marquee">
+                        <span class="text-marquee">
+                            Warriors of the Arena
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="hero-banner">
+        <div class="hero-content left">
+            <p class="subheading">WORLD BEST FACILITIES GAME</p>
+            <h1>FORGING LEGENDS<br>GAMING WORLD!</h1>
+            <div class="woo-button">
+                <a href="#" class="style-border">
+                    view more
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-content right">
+            <p class="subheading">RELEASES THE LATEST GAME</p>
+            <h1>GAME ON, POWER<br>UP, WIN BIG!</h1>
+            <div class="woo-button">
+
+                <a href="#" class="style-border">
+                    view more
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="Technically">
+        <div class="container">
+            <div class="main-tech">
+                <div class="split-line">
+                    <p class="tech">Technically Stabilized </p>
+                </div>
+                <div class="high">
+                    <h3 class="quality">High-Resolution Games</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white15.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white16.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white17.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white18.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white19.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white20.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white21.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bule">
+                        <img src="images/white22.png" alt="img" style="overflow: hidden;">
+                        <a href="#" class="icon">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <div class="gaming-cont">
+                            <h6>metaverse</h6>
+                            <h3>
+                                <a href="#">Sweet revenge gameplay</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- section end -->
+
+    <section class="main-video">
+        <div class="container">
+            <div class="gt-video">
+                <div class="gt-video-content">
+                    <h6 class="gt-subtitle">love to play</h6>
+                    <h2 class="gt-title">Sweet revenge<br>
+                        gameplay</h2>
+                    <a href="#" class="gt-theme-btn0">
+                        play now
+                    </a>
+                </div>
+                <div class="ripple">
+                    <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" class="video-btn ripple video-popup">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="gaming">
+        <div class="container">
+            <div class="game-ass">
+                <h6 class="access">gaming Accessories</h6>
+                <h2 class="gear">gear up gaming accessories</h2>
+            </div>
+            <div class="slick-slider">
+                <div class="element element-1">
+                    <span>25% off</span>
+                    <img src="images/white24.png" alt="img" class="img-fluid">
+                    <ul class="gt-shop-icon d-grid justify-content-center align-items-center">
+                        <li>
+                            <a href="#"><i class="far fa-heart"></i></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn00">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="gv-shop-content">
+                        <h5>
+                            <a href="#">
+                                Virtual Reality Glasses <br>
+                                &amp; Controllers
+                            </a>
+                        </h5>
+                        <p>$185.10-$285.30</p>
+                    </div>
+                </div>
+                <div class="element element-1">
+                    <span>25% off</span>
+                    <img src="images/white25.png" alt="img" class="img-fluid">
+                    <ul class="gt-shop-icon d-grid justify-content-center align-items-center">
+                        <li>
+                            <a href="#"><i class="far fa-heart"></i></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn00">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="gv-shop-content">
+                        <h5>
+                            <a href="#">
+                                Virtual Reality Glasses <br>
+                                &amp; Controllers
+                            </a>
+                        </h5>
+                        <p>$185.10-$285.30</p>
+                    </div>
+                </div>
+                <div class="element element-1">
+                    <span>25% off</span>
+                    <img src="images/white26.png" alt="img" class="img-fluid">
+                    <ul class="gt-shop-icon d-grid justify-content-center align-items-center">
+                        <li>
+                            <a href="#"><i class="far fa-heart"></i></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn00">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="gv-shop-content">
+                        <h5>
+                            <a href="#">
+                                Virtual Reality Glasses <br>
+                                &amp; Controllers
+                            </a>
+                        </h5>
+                        <p>$185.10-$285.30</p>
+                    </div>
+                </div>
+                <div class="element element-1">
+                    <span>25% off</span>
+                    <img src="images/white27.png" alt="img" class="img-fluid">
+                    <ul class="gt-shop-icon d-grid justify-content-center align-items-center">
+                        <li>
+                            <a href="#"><i class="far fa-heart"></i></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn00">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="gv-shop-content">
+                        <h5>
+                            <a href="#">
+                                Virtual Reality Glasses <br>
+                                &amp; Controllers
+                            </a>
+                        </h5>
+                        <p>$185.10-$285.30</p>
+                    </div>
+                </div>
+                <div class="element element-1">
+                    <span>25% off</span>
+                    <img src="images/white30.png" alt="img" class="img-fluid1">
+                    <ul class="gt-shop-icon d-grid justify-content-center align-items-center">
+                        <li>
+                            <a href="#"><i class="far fa-heart"></i></a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn00">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="gv-shop-content">
+                        <h5>
+                            <a href="#">
+                                Virtual Reality Glasses <br>
+                                &amp; Controllers
+                            </a>
+                        </h5>
+                        <p>$185.10-$285.30</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="testimonial">
+        <div class="right-shape">
+            <img src="images/white33.png" alt="img">
+        </div>
+        <div class="container">
+            <div class="testimonial-main">
+                <div class="testimonial-content">
+                    <h6 class="testimonial-subtitle">Our testimonials</h6>
+                    <h2 class="testimonial-title">Our testimonials</h2>
+                </div>
+                <div class="rating wow fadeInUp">
+                    <span>1200+ Clients Rating.</span>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+            </div>
+            <div class="main-slider">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide Start -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="user-info">
+                                    <img src="images/white31.png" alt="User" class="user-img" />
+                                    <div>
+                                        <h6>DANIEL SMITH</h6>
+                                        <p>SENIOR ENGINEER</p>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                    THIS DIGITAL AGENCY COMPLETELY TRANSFORMED OUR ONLINE PRESENCE. THEIR EXPERTISE,
+                                    CREATIVITY, AND ATTENTION TO DETAIL EXCEEDED ALL OUR EXPECTATIONS. WE HIGHLY
+                                    RTHEIR...
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Duplicate for more slides -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="user-info">
+                                    <img src="images/white31.png" alt="User" class="user-img" />
+                                    <div>
+                                        <h6>DANIEL SMITH</h6>
+                                        <p>SENIOR ENGINEER</p>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                    THIS DIGITAL AGENCY COMPLETELY TRANSFORMED OUR ONLINE PRESENCE. THEIR EXPERTISE,
+                                    CREATIVITY, AND ATTENTION TO DETAIL EXCEEDED ALL OUR EXPECTATIONS. WE HIGHLY
+                                    RTHEIR...
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="user-info">
+                                    <img src="images/white31.png" alt="User" class="user-img" />
+                                    <div>
+                                        <h6>DANIEL SMITH</h6>
+                                        <p>SENIOR ENGINEER</p>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                    THIS DIGITAL AGENCY COMPLETELY TRANSFORMED OUR ONLINE PRESENCE. THEIR EXPERTISE,
+                                    CREATIVITY, AND ATTENTION TO DETAIL EXCEEDED ALL OUR EXPECTATIONS. WE HIGHLY
+                                    RTHEIR...
+                                </p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="user-info">
+                                    <img src="images/white31.png" alt="User" class="user-img" />
+                                    <div>
+                                        <h6>DANIEL SMITH</h6>
+                                        <p>SENIOR ENGINEER</p>
+                                    </div>
+                                </div>
+                                <p class="testimonial-text">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                    THIS DIGITAL AGENCY COMPLETELY TRANSFORMED OUR ONLINE PRESENCE. THEIR EXPERTISE,
+                                    CREATIVITY, AND ATTENTION TO DETAIL EXCEEDED ALL OUR EXPECTATIONS. WE HIGHLY
+                                    RTHEIR...
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+                <div class="text-img">
+                    <img src="images/white32.png" alt="img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section end -->
+
+
+
+    <!-- section end -->
+
+
+    <section class="lastest">
+        <div class="container">
+            <div class="main-blog">
+                <div class="sub-blog">
+                    <h6 class="news">latest news</h6>
+                    <h2 class="news1">latest news & blog</h2>
+                </div>
+                <div class="woo-button1">
+                    <a href="#" class="style-border1">
+                        view all blogs
+                    </a>
+                </div>
+            </div>
+            <div class="Main-news">
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="images/white38.jpg" alt="img">
+                    </div>
+                    <div class="news-content">
+                        <ul class="list-news">
+                            <li><i class="fa-regular fa-calendar"></i>
+                                30 May, 2025
+                            </li>
+                        </ul>
+                        <h4>
+                            <a href="#">
+                                The evolution of online gaming and its rise
+                            </a>
+                        </h4>
+                        <p>
+                            Nunc consectetur ornare varius. Nulla massa velit, ultricies in volutpat a, viverra et
+                            nunc. spendisse non velit
+                        </p>
+                        <a href="#" class="icons">
+                            read more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="images/white39.jpg" alt="img">
+                    </div>
+                    <div class="news-content">
+                        <ul class="list-news">
+                            <li><i class="fa-regular fa-calendar"></i>
+                                30 May, 2025
+                            </li>
+                        </ul>
+                        <h4>
+                            <a href="#">
+                                The evolution of online gaming and its rise
+                            </a>
+                        </h4>
+                        <p>
+                            Nunc consectetur ornare varius. Nulla massa velit, ultricies in volutpat a, viverra et
+                            nunc. spendisse non velit
+                        </p>
+                        <a href="#" class="icons">
+                            read more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="images/white40.jpg" alt="img">
+                    </div>
+                    <div class="news-content">
+                        <ul class="list-news">
+                            <li><i class="fa-regular fa-calendar"></i>
+                                30 May, 2025
+                            </li>
+                        </ul>
+                        <h4>
+                            <a href="#">
+                                The evolution of online gaming and its rise
+                            </a>
+                        </h4>
+                        <p>
+                            Nunc consectetur ornare varius. Nulla massa velit, ultricies in volutpat a, viverra et
+                            nunc. spendisse non velit
+                        </p>
+                        <a href="#" class="icons">
+                            read more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+
+    <section class="gt-cover">
+        <div class="container">
+            <div class="gt-wrapper">
+                <div class="gt-image">
+                    <img src="images/white41.png" alt="img">
+                </div>
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="gt-cta-content">
+                            <h2 class="tx-title">Join xports to<br>
+                                Become Next PRO Gamer<br>
+                                Today !</h2>
+                        </div>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="gt-rt-img">
+                            <a href="#" class="gt-button">
+                                join community
+                            </a>
+                            <div class="man-image">
+                                <img src="images/white42.png" alt="img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="slider-11">
+        <div class="slider-container">
+            <div class="slider-track">
+                <!-- Repeat this block to fill slider -->
+                <div class="boot-img"><img src="images/white44.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white45.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white46.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white47.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white48.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white49.png" alt="img" /></div>
+
+                <!-- Duplicate for seamless loop -->
+                <div class="boot-img"><img src="images/white44.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white45.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white46.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white47.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white48.png" alt="img" /></div>
+                <div class="boot-img"><img src="images/white49.png" alt="img" /></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="gt-last">
+        <div class="container">
+            <div class="last-wrapper">
+                <div class="shape1">
+                    <img src="images/white51.png">
+                </div>
+                <h4>
+                    Sign up today to get the latest<br>
+                    inspiration & insights
+                </h4>
+                <form action="#">
+                    <div class="form-clt">
+                        <input type="text" name="email" id="email" placeholder="Your Email Address">
+                        <button type="submit" class="gt-theme-btn">
+                            subscribe now
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- section end -->
+
+    <section class="footer">
+        <div class="container">
+            <div class="main-footer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="footer-logo">
+                            <a href="#">
+                                <img src="images/white1.svg">
+                            </a>
+                        </div>
+                        <div class="space30"></div>
+                        <p class="footer-pass">A game studio crafting exciting, high-quality video games, prioritizing
+                            immersive gameplay and mechanics. Hac habitasse platea</p>
+                        <div class="space30"></div>
+                        <div class="footer-icon">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                        <div class="space30"></div>
+                    </div>
+                    <div class="col-md-2">
+                        <h5 class="footer-head">
+                            our studio
+                        </h5>
+                        <div class="space30"></div>
+                        <ul class="gt-footer-list">
+                            <li>
+                                <a href="#">about us</a>
+                            </li>
+                            <li>
+                                <a href="#">our team </a>
+                            </li>
+                            <li>
+                                <a href="#">Advertising </a>
+                            </li>
+                            <li>
+                                <a href="#">Legal Notices </a>
+                            </li>
+                            <li>
+                                <a href="#">Partnership </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2">
+                        <h5 class="footer-head">
+                            Utility Pages
+                        </h5>
+                        <div class="space30"></div>
+                        <ul class="gt-footer-list">
+                            <li>
+                                <a href="#">Terms of Service</a>
+                            </li>
+                            <li>
+                                <a href="#">Privacy/Terms </a>
+                            </li>
+                            <li>
+                                <a href="#">Gift Cards </a>
+                            </li>
+                            <li>
+                                <a href="#">Game Reviews </a>
+                            </li>
+                            <li>
+                                <a href="#">Subscriptions </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5 class="footer-head">
+                            download our games
+                        </h5>
+                        <div class="space30"></div>
+                        <div class="gt-footer-img">
+                            <div class="img-app">
+                                <img src="images/white52.jpg" alt="">
+                            </div>
+                            <div class="img-app">
+                                <img src="images/white53.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-wrapper00">
+                <p>© 2025&nbsp;xports. All Rights Reserved.</p>
+                <ul class="gt-footer-list wow fadeInUp">
+                    <li>
+                        <a href="#">Cookies</a>
+                    </li>
+                    <li>
+                        <a href="#">Privacy</a>
+                    </li>
+                    <li>
+                        <a href="#">Terms</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.js"></script>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target); // Optional: Remove observer after animation
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.left_view, .top_view').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,   // Default animation duration (ms)
+            once: true,       // Animate only once when scrolling down
+            easing: 'ease-in-out', // Easing option
+        });
+    </script>
+
+
+    <!-- Animated search bar -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+    <script>
+        var icon = $('.search-icon');
+        var form = $('form.search');
+
+        icon.click(function () {
+            form.toggleClass('open');
+            if (form.hasClass('open')) {
+                form.children('input.search').focus();
+            }
+        });
+    </script>
+
+
+
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+    <!-- slider-000 -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/jquery.slick/1.4.1/slick.min.js"></script>
+   <script>
+  $(".slick-slider").slick({
+    slidesToShow: 4,
+    infinite: true,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 4000,
+    arrows: true,
+    dots: false,
+    responsive: [
+      {
+        breakpoint: 1200,
+        settings: {
+          slidesToShow: 3
+        }
+      },
+      {
+        breakpoint: 992,
+        settings: {
+          slidesToShow: 2
+        }
+      },
+      {
+        breakpoint: 576,
+        settings: {
+          slidesToShow: 1
+        }
+      }
+    ]
+  });
+</script>
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper(".mySwiper", {
+            effect: "cards",
+            grabCursor: true,
+            loop: true,
+            watchSlidesProgress: true,
+            speed: 2000,
+            autoplay: {
+                delay: 8000, // Wait 8 seconds before moving to next
+                disableOnInteraction: false // Allow autoplay even after user interaction
+            },
+            cardsEffect: {
+                // This section is not valid for "cards" effect
+                // "cards" effect doesn't accept perSlideRotate etc.
+            }
+        });
+    </script>
+
+
+    <!-- pointer -->
+    <script>
+        const cursor = document.querySelector('.custom-cursor');
+
+        let mouseX = 0;
+        let mouseY = 0;
+        let currentX = 0;
+        let currentY = 0;
+        const speed = 0.15; // Adjust for smoothness (lower = smoother/slower)
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        function animateCursor() {
+            // Smooth follow using linear interpolation (lerp)
+            currentX += (mouseX - currentX) * speed;
+            currentY += (mouseY - currentY) * speed;
+
+            cursor.style.left = `${currentX}px`;
+            cursor.style.top = `${currentY}px`;
+
+            requestAnimationFrame(animateCursor);
+        }
+
+        animateCursor();
+
+
+
+    </script>
+
+
+
+
+</body>
+
+</html>
